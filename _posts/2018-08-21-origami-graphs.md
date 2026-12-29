@@ -3,7 +3,7 @@ layout: post
 title: Origami graphs
 date: 2018-08-21 07:21
 ---
-A couple of months ago I wrote here about [origami folding patterns in which each crease runs all the way across the paper]({{site.baseurl}}{% post_url 2018-06-22-vertex-free-flat %}). That's now detailed in an appendix of my new preprint "Realization and Connectivity of the Graphs of Origami Flat Foldings" ([arXiv:1808.06013](https://arxiv.org/abs/1808.06013), to appear at [Graph Drawing](https://dccg.upc.edu/gd2018/)). But as the title suggests, the main part of the paper is about a somewhat different topic.
+A couple of months ago I wrote here about [origami folding patterns in which each crease runs all the way across the paper]({{site.baseurl}}{% post_url 2018-06-22-vertex-free-flat %}). That's now detailed in an appendix of my new preprint "[Realization and connectivity of the graphs of origami flat foldings]((https://www.ics.uci.edu/~eppstein/pubs/p-origami-graphs.html)" ([arXiv:1808.06013](https://arxiv.org/abs/1808.06013), to appear at [Graph Drawing](https://dccg.upc.edu/gd2018/)). But as the title suggests, the main part of the paper is about a somewhat different topic.
 
 If you fold a piece of paper so that, in its folded state, it lies flat again (like the [bird base](https://commons.wikimedia.org/wiki/File:Bird_base.svg) from which an origami crane is made, but unlike the crane itself), and then you unfold the paper again and look at the creases that were used when it was in its folded state, those creases form straight line segments across the paper that continue until they meet other creases or the edge of the paper. They look like a planar graph! The question is: which graphs can you get in this way?
 

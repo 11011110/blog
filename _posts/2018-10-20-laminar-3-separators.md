@@ -3,7 +3,7 @@ layout: post
 title: Laminar 3-separators
 date: 2018-10-20 17:20
 ---
-My upcoming SODA paper with Bruce Reed, "Finding Maximal Sets of Laminar 3-Separators in Planar Graphs in Linear Time", is now online as [arXiv:1810.07825](https://arxiv.org/abs/1810.07825). It's about algorithms that work only on planar graphs, but one of its main motivations is as a subroutine in a different algorithm for a problem on non-planar graphs. How can that be?
+My upcoming SODA paper with Bruce Reed, "[Finding maximal sets of laminar 3-separators in planar graphs in linear time](https://www.ics.uci.edu/~eppstein/pubs/p-laminar.html)", is now online as [arXiv:1810.07825](https://arxiv.org/abs/1810.07825). It's about algorithms that work only on planar graphs, but one of its main motivations is as a subroutine in a different algorithm for a problem on non-planar graphs. How can that be?
 
 First, maybe I should say something about what the paper itself is about.
 In very rough terms, it's about finding tree-like structures of highly connected pieces in graphs that, overall, are not as well connected. We can measure the connectivity of a graph by its [vertex connectivity](https://en.wikipedia.org/wiki/K-vertex-connected_graph), the number of vertices you need to remove to disconnect the rest of the graph. A graph is $$k$$-vertex-connected if this number is at least $$k$$.

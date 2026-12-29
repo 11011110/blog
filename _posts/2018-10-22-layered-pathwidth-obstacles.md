@@ -22,7 +22,7 @@ This is just the width of a (tree decomposition, layering) pair whose tree decom
 {: style="text-align:center"}
 ![Layered path decomposition]({{site.baseurl}}/assets/2018/layered-path-decomp.svg)
 
-My newest preprint, "Minor-closed graph classes with bounded layered pathwidth" (with Vida Dujmović, Gwenäel Joret, Pat Morin, and David Wood, [arXiv:1810.08314](https://arxiv.org/abs/1810.08314)) proves the same style of forbidden-minor characterization for this concept: a minor-closed family of graphs has bounded local pathwidth, linear local pathwidth, or bounded layered pathwidth if and only if at least one apex-tree is not in the family. An apex-tree is a graph like the one below formed by adding a single vertex to a tree.
+My newest preprint, "[Minor-closed graph classes with bounded layered pathwidth](https://www.ics.uci.edu/~eppstein/pubs/p-layered-pw.html)" (with Vida Dujmović, Gwenäel Joret, Pat Morin, and David Wood, [arXiv:1810.08314](https://arxiv.org/abs/1810.08314)) proves the same style of forbidden-minor characterization for this concept: a minor-closed family of graphs has bounded local pathwidth, linear local pathwidth, or bounded layered pathwidth if and only if at least one apex-tree is not in the family. An apex-tree is a graph like the one below formed by adding a single vertex to a tree.
 
 {: style="text-align:center"}
 ![An apex tree]({{site.baseurl}}/assets/2015/ApexTree.svg)
